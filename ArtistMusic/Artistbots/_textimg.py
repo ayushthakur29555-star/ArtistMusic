@@ -4,7 +4,7 @@
 #
 # Project      : ArtistBots API Telegram Music Bot
 # Powered By   : Artist
-# Channel      : https://t.me/artistbots
+# Channel      : https://t.me/Snehbots
 # ==========================================================
 #
 # Multi-font text renderer for the welcome card.

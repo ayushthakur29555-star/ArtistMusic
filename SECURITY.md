@@ -3,7 +3,7 @@
 # 🔐 Security Policy
 
 **ArtistMusic** — ArtistBots API Telegram Music Bot
-Made by **Artist** · [@elevenyts](https://github.com/elevenyts) · [ArtistBots](https://t.me/Artistbots)
+Made by **Artist** · [@elevenyts](https://github.com/elevenyts) · [ArtistBots](https://t.me/Snehbots)
 
 </div>
 
@@ -53,7 +53,7 @@ Please include:
 **In scope**
 
 - Bypassing owner / sudo / admin / auth checks (e.g. a normal user running `/eval`, `/broadcast`, `/restart`)
-- Leaking `BOT_TOKEN`, `STRING_SESSION`, `MONGO_DB_URI`, `API_HASH`, `ARTISTBOTS_KEY` or cookies through logs, messages or errors
+- Leaking `BOT_TOKEN`, `STRING_SESSION`, `MONGO_DB_URI`, `API_HASH`, `SNEHBOTS_KEY` or cookies through logs, messages or errors
 - Code / command injection (shell, ffmpeg, yt-dlp arguments, Mongo queries)
 - Path traversal or unsafe file handling in downloads, cache or sticker tools
 - Denial-of-service that one user can trigger against the whole bot
@@ -61,7 +61,7 @@ Please include:
 **Out of scope**
 
 - Problems in Telegram itself, Pyrogram / kurigram, py-tgcalls, MongoDB, yt-dlp or FFmpeg (report those upstream)
-- The ArtistBots API service itself (`api.artistbotsapi.bond`)
+- The SnehBots API service itself (`api.snehbots.bond`)
 - A deployer leaving their own secrets public, or running with a weak setup (see the checklist below)
 - Spam, FloodWait or rate limits caused by normal use
 - Social engineering
@@ -82,7 +82,7 @@ Please include:
 
 - [ ] Use a **separate Telegram account** for the assistant (`STRING_SESSION`). Never use your main account.
 - [ ] Enable two-step verification on the owner account and on the assistant account.
-- [ ] Keep the **logger group private** — it receives logs and the song cache.
+- [ ] Keep the **logger group private** — it receives logs.
 - [ ] Give the bot only the admin rights it needs.
 
 **Owner power**
@@ -114,6 +114,6 @@ Good-faith research that follows this policy will not be treated as hostile.
 <div align="center">
 
 Made with ❤️ by **Artist** · Powered by **ArtistBots**
-[GitHub](https://github.com/elevenyts) · [Channel](https://t.me/Artistbots) · [Support](https://t.me/snehbots)
+[GitHub](https://github.com/elevenyts) · [Channel](https://t.me/Snehbots) · [Support](https://t.me/snehbots)
 
 </div>

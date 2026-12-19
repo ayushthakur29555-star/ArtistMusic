@@ -6,8 +6,8 @@
 # Powered By   : Artist
 # Type         : API Based Telegram Music Bot
 #
-# Bot          : @ArtistApibot
-# Channel      : https://t.me/artistbots
+# Bot          : @snehapibot
+# Channel      : https://t.me/Snehbots
 # GitHub       : https://github.com/elevenyts/ArtistMusic
 #
 # Unauthorized copying, modification, or redistribution
@@ -49,3 +49,5 @@ class Track:
     view_count: str = None
     is_live: bool = False
     video: bool = False  # ← ADDED
+    log_msg: object = None  # play-log message (Snehbots tag edit ke liye)
+    log_tagged: bool = False

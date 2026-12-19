@@ -6,8 +6,8 @@
 # Powered By   : Artist
 # Type         : API Based Telegram Music Bot
 #
-# Bot          : @ArtistApibot
-# Channel      : https://t.me/artistbots
+# Bot          : @snehapibot
+# Channel      : https://t.me/Snehbots
 # GitHub       : https://github.com/elevenyts/ArtistMusic
 #
 # Unauthorized copying, modification, or redistribution
@@ -87,15 +87,13 @@ class PreloadManager:
 
             logger.debug(f"Starting preload for chat {chat_id}: {media.title}")
             
-            # Download the track, then push it to the logger group so that a
-            # skip / later play is served instantly (disk or Telegram file_id)
+            # Download the track in advance so a skip / later play starts faster
             video = getattr(media, "video", False)
             if not media.file_path:
                 async with self._sem:
                     media.file_path = await yt.download(media.id, video=video)
             if media.file_path:
                 self._preloaded.setdefault(chat_id, set()).add(media.id)
-                await yt.cache_to_logger(media.id, media.file_path, video=video)
                 logger.debug(f"Preload complete for chat {chat_id}: {media.title}")
                 
         except asyncio.CancelledError:
@@ -156,7 +154,7 @@ class PreloadManager:
 
     async def start_preload(self, chat_id: int, count: int | None = None) -> None:
         """
-        Download + logger-cache every queued (not currently playing) track.
+        Download every queued (not currently playing) track.
 
         Called whenever songs are added to the queue and after each track
         change. Already downloaded / in-progress tracks are skipped, so it is
@@ -180,9 +178,6 @@ class PreloadManager:
                 if getattr(media, "is_live", False):
                     continue
                 if media.file_path:
-                    # Disk pe hai, par logger group mein na ho toh upload kar do
-                    if not self.is_preloaded(chat_id, media.id):
-                        await self.preload_next(chat_id, media)
                     continue
                 await self.preload_next(chat_id, media)
 

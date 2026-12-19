@@ -69,7 +69,7 @@
   "ping_pong": "🎵  <b>˹ ᴀʀᴛɪsᴛ ˼  ╌  সিস্টেমের স্থিতি</b>\n\n<blockquote>━━━  পারফরম্যান্স  ━━━\n\n⚡  ল্যাটেন্সি      ╌  <code>{0} ms</code>\n⏰  আপটাইম       ╌  <code>{1}</code>\n📞  PyTgCalls   ╌  <code>{2} ms</code>\n💾  র্যাম          ╌  <code>{3}</code>\n🖥  সিপিইউ          ╌  <code>{4}%</code></blockquote>\n\n<blockquote>━━━  আমাদের ব্যাপ্তি  ━━━\n\n◈  {5}+ সক্রিয় গ্রুপ\n◈  ক্রিস্টাল ক্লিয়ার ওপাস অডিও\n◈  স্মার্ট কিউ  (30+ গান)\n◈  মাল্টি-অ্যাসিস্ট্যান্ট সাপোর্ট\n◈  24/7 নির্ভরযোগ্য আপটাইম</blockquote>",
   "play_admin": "<blockquote>🛡  কেবলমাত্র অ্যাডমিন\n\nকেবলমাত্র অ্যাডমিনদের এই চ্যাটে সঙ্গীত বাজানোর অনুমতি রয়েছে।</blockquote>",
   "play_banned": "<blockquote>🚫  অ্যাসিস্ট্যান্ট নিষিদ্ধ\n\n{0} অ্যাসিস্ট্যান্ট আপনার চ্যাটে নিষিদ্ধ (Banned)।\n\n🆔  <code>{1}</code>\n📛  {2}\n🔗  {3}</blockquote>",
-  "play_media": "➲ <b>এখন বাজছে</b>   \n\n🎧  <a href={0}><b>{1}</b></a>\n🕔  {2}  |  👤  {3}\n\n<i>❤️  পরিচালিত  <a href=\"https://t.me/ArtistBots\">˹ ᴀʀᴛɪsᴛ ˼</a></i>",
+  "play_media": "➲ <b>এখন বাজছে</b>   \n\n🎧  <a href={0}><b>{1}</b></a>\n🕔  {2}  |  👤  {3}\n\n<i>❤️  পরিচালিত  <a href=\"https://t.me/Snehbots\">˹ ᴀʀᴛɪsᴛ ˼</a></i>",
   "play_log": "<blockquote>🎵  {0} প্লে লগ\n\n🏠  চ্যাট: <code>{1}</code>  ┊  {2}\n👤  ব্যবহারকারী: <code>{3}</code>  ┊  {4}\n🔗  {5}\n\n🎶  শিরোনাম: {6}\n⏱  সময়কাল: {7} মিনিট</blockquote>",
   "play_queued": "<u>কিউতে যোগ করা হয়েছে:</u> {0}\nশিরোনাম: <a href={1}>{2}</a>\nসময়কাল: {3} মিনিট\nঅনুরোধকারী: {4}",
   "play_usage": "<blockquote>📋  <b>ব্যবহার পদ্ধতি:</b>\n\n<code>/play [গানের নাম / ইউটিউব লিঙ্ক / অডিওর উত্তর দিন]</code></blockquote>",

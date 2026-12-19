@@ -30,8 +30,8 @@ Author       : Artist
 Brand        : ArtistBots
 GitHub       : https://github.com/elevenyts
 Repository   : https://github.com/elevenyts/ArtistxMusic
-Bot          : @ArtistApibot
-Channel      : https://t.me/Artistbots
+Bot          : @snehapibot
+Channel      : https://t.me/Snehbots
 Support      : https://t.me/snehbots
 
 What the MIT License lets you do
@@ -58,8 +58,8 @@ Trademarks and services
 -----------------------
   The names "ArtistBots", "ArtistMusic", "Artistbots API" and the bot/channel
   names above identify the original author's work and services. This license
-  covers the source code only. It does not grant rights to the ArtistBots API
-  service (api.artistbotsapi.bond), its keys, or its uptime — those are
+  covers the source code only. It does not grant rights to the SnehBots API
+  service (api.snehbots.bond), its keys, or its uptime — those are
   governed by the terms of that service.
 
 ==============================================================================

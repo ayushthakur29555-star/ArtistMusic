@@ -6,8 +6,8 @@
 # Powered By   : Artist
 # Type         : API Based Telegram Music Bot
 #
-# Bot          : @ArtistApibot
-# Channel      : https://t.me/artistbots
+# Bot          : @snehapibot
+# Channel      : https://t.me/Snehbots
 # GitHub       : https://github.com/elevenyts/ArtistMusic
 #
 # Unauthorized copying, modification, or redistribution
@@ -98,36 +98,6 @@ async def _logger(_, m: types.Message):
     else:
         await db.set_logger(False)
         await m.reply_text(m.lang["logger_off"])
-
-
-@app.on_message(filters.command(["loggercache"]) & app.sudo_filter)
-@lang.language()
-async def _logger_cache(_, m: types.Message):
-    """Turn the audio/video cache in the logger group ON/OFF (default OFF)."""
-    try:
-        await m.delete()
-    except Exception:
-        pass
-
-    state = "ON ✅" if db.is_logger_cache() else "OFF ⏹"
-    if len(m.command) < 2 or m.command[1].lower() not in ("on", "off"):
-        return await m.reply_text(
-            f"<blockquote>📋 <b>Usage:</b>\n\n/{m.command[0]} [on | off]\n\n"
-            f"Logger audio/video cache: <b>{state}</b></blockquote>"
-        )
-
-    if m.command[1].lower() == "on":
-        await db.set_logger_cache(True)
-        await m.reply_text(
-            "<blockquote>✅ Logger audio/video cache <b>enabled</b>.\n"
-            "New tracks will be uploaded to the logger group and reused.</blockquote>"
-        )
-    else:
-        await db.set_logger_cache(False)
-        await m.reply_text(
-            "<blockquote>⏹ Logger audio/video cache <b>disabled</b>.\n"
-            "Nothing will be uploaded to or served from the logger group.</blockquote>"
-        )
 
 
 @app.on_message(filters.command(["restart"]) & app.sudo_filter)

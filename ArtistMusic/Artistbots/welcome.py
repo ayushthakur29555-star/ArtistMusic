@@ -4,7 +4,7 @@
 #
 # Project      : ArtistBots API Telegram Music Bot
 # Powered By   : Artist
-# Channel      : https://t.me/artistbots
+# Channel      : https://t.me/Snehbots
 #
 # Plugin       : Group welcome card (image + info + colored buttons)
 # Location     : ArtistMusic/Artistbots/welcome.py

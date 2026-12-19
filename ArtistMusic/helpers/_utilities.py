@@ -6,8 +6,8 @@
 # Powered By   : Artist
 # Type         : API Based Telegram Music Bot
 #
-# Bot          : @ArtistApibot
-# Channel      : https://t.me/artistbots
+# Bot          : @snehapibot
+# Channel      : https://t.me/Snehbots
 # GitHub       : https://github.com/elevenyts/ArtistMusic
 #
 # Unauthorized copying, modification, or redistribution
@@ -85,9 +85,9 @@ class Utilities:
         m: types.Message,
         title: str,
         duration: str,
-    ) -> None:
+    ):
         if m.chat.id == app.logger:
-            return
+            return None
         from ArtistMusic.helpers._admins import get_requester
         _req = get_requester(m)
         _uid = _req.id
@@ -102,7 +102,12 @@ class Utilities:
             title,
             duration,
         )
-        await app.send_message(chat_id=app.logger, text=_text)
+        sent = await app.send_message(chat_id=app.logger, text=_text)
+        try:
+            setattr(sent, "_log_html", _text)  # baad me edit karne ke liye original text
+        except Exception:
+            pass
+        return sent
 
     async def autoplay_log(
         self,

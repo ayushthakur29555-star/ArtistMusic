@@ -4,7 +4,7 @@
 #
 # Project      : ArtistBots API Telegram Music Bot
 # Powered By   : Artist
-# Channel      : https://t.me/artistbots
+# Channel      : https://t.me/Snehbots
 #
 # Plugin       : VC Log  (who joined / who left the voice chat)
 # Location     : ArtistMusic/Artistbots/vclog.py

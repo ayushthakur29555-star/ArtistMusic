@@ -6,8 +6,8 @@
 # Powered By   : Artist 
 # Type         : API Based Telegram Music Bot
 #
-# Bot          : @ArtistApibot
-# Channel      : https://t.me/artistbots
+# Bot          : @snehapibot
+# Channel      : https://t.me/Snehbots
 # GitHub       : https://github.com/elevenyts/ArtistMusic
 #
 # Unauthorized copying, modification, or redistribution
@@ -17,9 +17,14 @@ import random
 from os import getenv
 from typing import List
 from urllib.parse import urlparse
+from pathlib import Path
 from dotenv import load_dotenv
 
-load_dotenv()
+# Read both ".env" and "Artist.env" (project folder, works from any cwd).
+# ".env" is loaded first so it wins; "Artist.env" fills whatever is missing.
+_BASE_DIR = Path(__file__).resolve().parent
+for _name in (".env", "Artist.env"):
+    load_dotenv(_BASE_DIR / _name, override=False)
 
 # ----------------------------------------------------------
 # Media link support for START_IMG / PING_IMG / ADD_IMG / RADIO_IMG / DEFAULT_THUMB
@@ -137,13 +142,16 @@ class Config:
         self.VIDEO_PLAY: bool = self._str_to_bool(getenv("VIDEO_PLAY", "True"))
         self.VIDEO_MAX_HEIGHT: int = self._parse_video_height()
 
-        # ArtistBots API t.me/Artistbots 
-        self.ARTISTBOTS_API_URL: str = getenv("ARTISTBOTS_API_URL", "https://api.artistbotsapi.bond")
-        self.ARTISTBOTS_KEY: str = getenv("ARTISTBOTS_KEY", "")
+        # SnehBots API t.me/Snehbots 
+        self.SNEHBOTS_API_URL: str = getenv("SNEHBOTS_API_URL", "https://api.snehbots.bond")
+        self.SNEHBOTS_KEY: str = getenv("SNEHBOTS_KEY", "")
         self.ENABLE_API: bool = self._str_to_bool(getenv("ENABLE_API", "True"))
         self.ENABLE_COOKIES_FALLBACK: bool = self._str_to_bool(getenv("ENABLE_COOKIES_FALLBACK", "True"))
         self.API_TIMEOUT: int = int(getenv("API_TIMEOUT", "60"))
         self.API_STREAM_TIMEOUT: int = int(getenv("API_STREAM_TIMEOUT", "300"))
+
+        # Play Telegram-cached songs while they are still downloading
+        self.TG_DIRECT_PLAY: bool = self._str_to_bool(getenv("TG_DIRECT_PLAY", "True"))
 
         # YouTube Cookies
         self.COOKIES_URL: List[str] = self._parse_cookies()
@@ -230,8 +238,8 @@ class Config:
         if missing:
             raise SystemExit(f"Missing required env vars: {', '.join(missing)}")
         
-        if self.ENABLE_API and not self.ARTISTBOTS_KEY:
-            print("Warning: ENABLE_API is True but ARTISTBOTS_KEY is not set")
+        if self.ENABLE_API and not self.SNEHBOTS_KEY:
+            print("Warning: ENABLE_API is True but SNEHBOTS_KEY is not set")
 
 
 config = Config()

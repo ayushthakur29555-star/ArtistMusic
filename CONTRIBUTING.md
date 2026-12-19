@@ -3,7 +3,7 @@
 # 🤝 Contributing to ArtistMusic
 
 Thanks for helping make **ArtistMusic** better!
-Made by **Artist** · [@elevenyts](https://github.com/elevenyts) · [ArtistBots](https://t.me/Artistbots)
+Made by **Artist** · [@elevenyts](https://github.com/elevenyts) · [ArtistBots](https://t.me/Snehbots)
 
 </div>
 
@@ -180,6 +180,6 @@ Contributors keep credit through Git history and release notes. The original aut
 <div align="center">
 
 Made with ❤️ by **Artist** · Powered by **ArtistBots**
-[GitHub](https://github.com/elevenyts) · [Channel](https://t.me/Artistbots) · [Support](https://t.me/snehbots)
+[GitHub](https://github.com/elevenyts) · [Channel](https://t.me/Snehbots) · [Support](https://t.me/snehbots)
 
 </div>

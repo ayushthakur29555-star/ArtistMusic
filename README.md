@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://artistbox.bond/f/odklxlnu.svg" width="100%" height="500">
+<img src="https://files.snehbots.cyou/f/utkkucx9.svg" width="100%" height="500">
 
 <br>
 <br><br>
@@ -12,7 +12,7 @@
 
 <br>
 
-[![Telegram Channel](https://img.shields.io/badge/📢_Channel-Artistbots-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white&labelColor=0D1117)](https://t.me/Artistbots)
+[![Telegram Channel](https://img.shields.io/badge/📢_Channel-Artistbots-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white&labelColor=0D1117)](https://t.me/Snehbots)
 [![Support Group](https://img.shields.io/badge/💬_Support-ArtistMusic-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white&labelColor=0D1117)](https://t.me/snehbots)
 
 </div>
@@ -189,8 +189,8 @@
 | `MONGO_DB_URI` | ✅ | MongoDB connection string |
 | `LOGGER_ID` | ✅ | Telegram group ID for logs |
 | `OWNER_ID` | ✅ | Your Telegram user ID (main owner) |
-| `ARTISTBOTS_API_URL` | ⚙️ | ArtistBots API endpoint — `https://api.artistbotsapi.bond` (default) |
-| `ARTISTBOTS_KEY` | ⚙️ | API key — log in at [artistbotsapi.bond](https://artistbotsapi.bond) to get your key |
+| `SNEHBOTS_API_URL` | ⚙️ | SnehBots API endpoint — `https://api.snehbots.bond` (default) |
+| `SNEHBOTS_KEY` | ⚙️ | API key — log in at [dash.snehbots.bond](https://dash.snehbots.bond) to get your key |
 | `SUPPORT_CHAT` | 🔵 | Support group link (optional) |
 | `SUPPORT_CHANNEL` | 🔵 | Updates channel link (optional) |
 | `MEDIA_URLS` | 🔵 | Comma/space separated image/gif/mp4 links; one is picked at random (no repeat until all shown) for START, PING, ADD, RADIO and DEFAULT_THUMB (optional) |
@@ -452,7 +452,7 @@ Stop a running tag session.
 
 | Platform | Link |
 |:---:|:---:|
-| 📢 Updates Channel | [Artistbots](https://t.me/Artistbots) |
+| 📢 Updates Channel | [Artistbots](https://t.me/Snehbots) |
 | 💬 Support Group | [snehbots](https://t.me/snehbots) |
 
 </div>

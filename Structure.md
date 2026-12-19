@@ -3,7 +3,7 @@
 # 🗂️ Project Structure
 
 Where everything lives in **ArtistMusic**.
-Made by **Artist** · [@elevenyts](https://github.com/elevenyts) · [ArtistBots](https://t.me/Artistbots)
+Made by **Artist** · [@elevenyts](https://github.com/elevenyts) · [ArtistBots](https://t.me/Snehbots)
 
 </div>
 
@@ -67,7 +67,7 @@ ArtistMusic/
 | `bot.py` | `Bot` — the main Pyrogram bot client; holds owner, sudoers, blacklist filters |
 | `userbot.py` | `Userbot` — up to 3 assistant accounts (`STRING_SESSION`, `2`, `3`) that join voice chats |
 | `calls.py` | `TgCall` — voice/video streaming with py-tgcalls: play, pause, resume, seek, next, stop |
-| `youtube.py` | `YouTube` — search, playlists, ArtistBots API `/download`, cookies fallback, logger-group song cache |
+| `youtube.py` | `YouTube` — search, playlists, SnehBots API `/download`, cookies fallback |
 | `mongo.py` | `MongoDB` — all database access plus in-memory caches (admins, auth, chats, language, cache) |
 | `preload.py` | Background preloading of upcoming tracks |
 | `autoplay.py` | Picks a related track when the queue ends (`/autoplay`) |
@@ -149,6 +149,6 @@ Add a new one as described in [CONTRIBUTING.md](CONTRIBUTING.md#translations).
 <div align="center">
 
 Made with ❤️ by **Artist** · Powered by **ArtistBots**
-[GitHub](https://github.com/elevenyts) · [Channel](https://t.me/Artistbots) · [Support](https://t.me/snehbots)
+[GitHub](https://github.com/elevenyts) · [Channel](https://t.me/Snehbots) · [Support](https://t.me/snehbots)
 
 </div>

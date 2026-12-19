@@ -4,7 +4,7 @@
 #
 # Project      : ArtistBots API Telegram Music Bot
 # Powered By   : Artist
-# Channel      : https://t.me/artistbots
+# Channel      : https://t.me/Snehbots
 # ==========================================================
 #
 # Shared helpers for the Artistbots group-manager plugins

@@ -57,7 +57,7 @@ Made with ❤️ by **Artist** · Powered by **ArtistBots**
 
 `Pyrogram` · `PyTgCalls` · `MongoDB` · `Telegram Bot API`
 
-📢 Channel: [Artistbots](https://t.me/artistbots) · 💬 Support: [snehbots](https://t.me/snehbots)
+📢 Channel: [Artistbots](https://t.me/Snehbots) · 💬 Support: [snehbots](https://t.me/snehbots)
 
 ```
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━

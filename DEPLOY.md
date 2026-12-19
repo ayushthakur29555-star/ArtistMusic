@@ -9,12 +9,12 @@ Sab platforms Docker use karte hain (ffmpeg install ho jata hai → music + anim
 | `STRING_SESSION` | ✅ | Assistant account ka Pyrogram v2 session |
 | `MONGO_DB_URI` | ✅ | MongoDB connection string |
 | `OWNER_ID` | ✅ | Aapki Telegram ID (main owner) |
-| `LOGGER_ID` | ✅ | Logger group ID (`-100…`). **Song cache bhi isi se chalta hai** |
-| `ARTISTBOTS_KEY` | ✅ | ArtistBots API key. Log in at https://artistbotsapi.bond to get it |
+| `LOGGER_ID` | ✅ | Logger group ID (`-100…`). |
+| `SNEHBOTS_KEY` | ✅ | SnehBots API key. Log in at https://dash.snehbots.bond to get it |
 | `API_ID`, `API_HASH` | ✅ | my.telegram.org se |
-| `ARTISTBOTS_API_URL` | ❌ | Default `https://api.artistbotsapi.bond` |
+| `SNEHBOTS_API_URL` | ❌ | Default `https://api.snehbots.bond` |
 
-Bot ko Logger group me add karke admin banao (cache ke liye file bhejne ki permission chahiye).
+Bot ko Logger group me add karke admin banao.
 
 ## Render
 1. Repo GitHub par push karo.
@@ -26,7 +26,7 @@ Bot ko Logger group me add karke admin banao (cache ke liye file bhejne ki permi
 ```bash
 heroku create your-app-name
 heroku stack:set container
-heroku config:set BOT_TOKEN=... STRING_SESSION=... MONGO_DB_URI=... OWNER_ID=... LOGGER_ID=... ARTISTBOTS_KEY=... API_ID=... API_HASH=...
+heroku config:set BOT_TOKEN=... STRING_SESSION=... MONGO_DB_URI=... OWNER_ID=... LOGGER_ID=... SNEHBOTS_KEY=... API_ID=... API_HASH=...
 git push heroku main
 heroku ps:scale worker=1
 ```
@@ -40,7 +40,7 @@ heroku ps:scale worker=1
 ## Fly.io
 ```bash
 fly launch --no-deploy --copy-config
-fly secrets set BOT_TOKEN=... STRING_SESSION=... MONGO_DB_URI=... OWNER_ID=... LOGGER_ID=... ARTISTBOTS_KEY=... API_ID=... API_HASH=...
+fly secrets set BOT_TOKEN=... STRING_SESSION=... MONGO_DB_URI=... OWNER_ID=... LOGGER_ID=... SNEHBOTS_KEY=... API_ID=... API_HASH=...
 fly deploy
 ```
 

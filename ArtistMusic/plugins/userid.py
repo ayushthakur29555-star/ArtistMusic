@@ -5,7 +5,7 @@
 # Project      : ArtistBots API Telegram Music Bot
 # Powered By   : Artist
 #
-# Channel      : https://t.me/artistbots
+# Channel      : https://t.me/Snehbots
 # GitHub       : https://github.com/elevenyts/ArtistMusic
 # ==========================================================
 import html

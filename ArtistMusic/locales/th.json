@@ -69,7 +69,7 @@
   "ping_pong": "🎵  <b>˹ ᴀʀᴛɪsᴛ ˼  ╌  สถานะระบบ</b>\n\n<blockquote>━━━  ประสิทธิภาพ  ━━━\n\n⚡  ความหน่วง      ╌  <code>{0} ms</code>\n⏰  ระยะเวลาทำงาน ╌  <code>{1}</code>\n📞  PyTgCalls    ╌  <code>{2} ms</code>\n💾  RAM          ╌  <code>{3}</code>\n🖥  CPU          ╌  <code>{4}%</code></blockquote>\n\n<blockquote>━━━  การเข้าถึงของเรา  ━━━\n\n◈  {5}+ กลุ่มที่ใช้งานอยู่\n◈  เสียง Opus คมชัดใส\n◈  คิวอัจฉริยะ (30+ เพลง)\n◈  รองรับผู้ช่วยหลายตัว\n◈  ทำงานเสถียรตลอด 24/7</blockquote>",
   "play_admin": "<blockquote>🛡  เฉพาะผู้ดูแลระบบเท่านั้น\n\nเฉพาะผู้ดูแลระบบเท่านั้นที่ได้รับอนุญาตให้เล่นเพลงในแชทนี้</blockquote>",
   "play_banned": "<blockquote>🚫  ผู้ช่วยถูกแบน\n\nผู้ช่วย {0} ถูกแบนออกจากแชทของคุณ\n\n🆔  <code>{1}</code>\n📛  {2}\n🔗  {3}</blockquote>",
-  "play_media": "➲ <b>กำลังเล่น</b>   \n\n🎧  <a href={0}><b>{1}</b></a>\n🕔  {2}  |  👤  {3}\n\n<i>❤️  สนับสนุนโดย  <a href=\"https://t.me/ArtistBots\">˹ ᴀʀᴛɪsᴛ ˼</a></i>",
+  "play_media": "➲ <b>กำลังเล่น</b>   \n\n🎧  <a href={0}><b>{1}</b></a>\n🕔  {2}  |  👤  {3}\n\n<i>❤️  สนับสนุนโดย  <a href=\"https://t.me/Snehbots\">˹ ᴀʀᴛɪsᴛ ˼</a></i>",
   "play_log": "<blockquote>🎵  {0} บันทึกการเล่น\n\n🏠  แชท: <code>{1}</code>  ┊  {2}\n👤  ผู้ใช้: <code>{3}</code>  ┊  {4}\n🔗  {5}\n\n🎶  ชื่อเพลง: {6}\n⏱  ความยาว: {7} นาที</blockquote>",
   "play_queued": "<u>เพิ่มลงในคิวแล้ว:</u> {0}\nชื่อเพลง: <a href={1}>{2}</a>\nความยาว: {3} นาที\nโดย: {4}",
   "play_usage": "<blockquote>📋  <b>วิธีใช้งาน:</b>\n\n<code>/play [ชื่อเพลง / ลิงก์ YouTube / ตอบกลับไฟล์เสียง]</code></blockquote>",

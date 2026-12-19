@@ -69,7 +69,7 @@
   "ping_pong": "🎵  <b>˹ ᴀʀᴛɪsᴛ ˼  ╌  ESTADO DEL SISTEMA</b>\n\n<blockquote>━━━  RENDIMIENTO  ━━━\n\n⚡  Latencia      ╌  <code>{0} ms</code>\n⏰  Tiempo activo ╌  <code>{1}</code>\n📞  PyTgCalls     ╌  <code>{2} ms</code>\n💾  RAM           ╌  <code>{3}</code>\n🖥  CPU           ╌  <code>{4}%</code></blockquote>\n\n<blockquote>━━━  NUESTRO ALCANCE  ━━━\n\n◈  {5}+ Grupos activos\n◈  Audio Opus de alta claridad\n◈  Cola inteligente (30+ canciones)\n◈  Soporte multi-asistente\n◈  Disponibilidad 24/7 garantizada</blockquote>",
   "play_admin": "<blockquote>🛡  SOLO ADMINISTRADORES\n\nSolo los administradores tienen permitido reproducir música en este chat.</blockquote>",
   "play_banned": "<blockquote>🚫  ASISTENTE BANEADO\n\nEl asistente {0} está baneado de tu chat.\n\n🆔  <code>{1}</code>\n📛  {2}\n🔗  {3}</blockquote>",
-  "play_media": "➲ <b>REPRODUCIENDO AHORA</b>   \n\n🎧  <a href={0}><b>{1}</b></a>\n🕔  {2}  |  👤  {3}\n\n<i>❤️  Desarrollado por  <a href=\"https://t.me/ArtistBots\">˹ ᴀʀᴛɪsᴛ ˼</a></i>",
+  "play_media": "➲ <b>REPRODUCIENDO AHORA</b>   \n\n🎧  <a href={0}><b>{1}</b></a>\n🕔  {2}  |  👤  {3}\n\n<i>❤️  Desarrollado por  <a href=\"https://t.me/Snehbots\">˹ ᴀʀᴛɪsᴛ ˼</a></i>",
   "play_log": "<blockquote>🎵  {0} Registro de reproducción\n\n🏠  Chat: <code>{1}</code>  ┊  {2}\n👤  Usuario: <code>{3}</code>  ┊  {4}\n🔗  {5}\n\n🎶  Título: {6}\n⏱  Duración: {7} min</blockquote>",
   "play_queued": "<u>AÑADIDO A LA COLA:</u> {0}\nTítulo: <a href={1}>{2}</a>\nDuración: {3} min\nPor: {4}",
   "play_usage": "<blockquote>📋  <b>USO:</b>\n\n<code>/play [nombre de canción / url de youtube / responder a audio]</code></blockquote>",

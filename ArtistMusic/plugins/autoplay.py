@@ -6,8 +6,8 @@
   # Powered By   : Artist
   # Type         : API Based Telegram Music Bot
   #
-  # Bot          : @ArtistApibot
-  # Channel      : https://t.me/artistbots
+  # Bot          : @snehapibot
+  # Channel      : https://t.me/Snehbots
   # GitHub       : https://github.com/elevenyts/ArtistMusic
   #
   # Unauthorized copying, modification, or redistribution

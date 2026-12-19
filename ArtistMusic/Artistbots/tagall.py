@@ -4,7 +4,7 @@
 #
 # Project      : ArtistBots API Telegram Music Bot
 # Powered By   : Artist
-# Channel      : https://t.me/artistbots
+# Channel      : https://t.me/Snehbots
 #
 # Plugin       : Tag members  (utag / all / mention / tagall)
 # Location     : ArtistMusic/Artistbots/tagall.py

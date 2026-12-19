@@ -6,8 +6,8 @@
 # Powered By   : Artist
 # Type         : API Based Telegram Music Bot
 #
-# Bot          : @ArtistApibot
-# Channel      : https://t.me/artistbots
+# Bot          : @snehapibot
+# Channel      : https://t.me/Snehbots
 # GitHub       : https://github.com/elevenyts/ArtistMusic
 #
 # Unauthorized copying, modification, or redistribution
@@ -70,7 +70,6 @@ class MongoDB:
         self.notified = []
         self.cache = self.db.cache
         self.logger = False
-        self.logger_cache = False  # audio/video cache in logger group (default OFF)
         self.maintenance = False  # Maintenance mode status
         self.vplay_enabled = config.VIDEO_PLAY
 
@@ -95,8 +94,6 @@ class MongoDB:
         self.users = []
         self.usersdb = self.db.users
 
-        self.songcachedb = self.db.song_cache
-
         self.user_lang = {}  # Cache: per-user language preference (chat-independent)
         self.userlangdb = self.db.userlang
 
@@ -120,7 +117,6 @@ class MongoDB:
                 await self.authdb.create_index("_id")
                 await self.langdb.create_index("_id")
                 await self.cache.create_index("_id")
-                await self.songcachedb.create_index("_id")
                 await self.userlangdb.create_index("_id")
 
                 await self.load_cache()
@@ -385,59 +381,6 @@ class MongoDB:
             {"$set": {"status": status}},
             upsert=True,
         )
-
-    # LOGGER CACHE TOGGLE (audio/video upload + reuse via logger group)
-    def is_logger_cache(self) -> bool:
-        return bool(self.logger_cache)
-
-    async def get_logger_cache(self) -> bool:
-        doc = await self.cache.find_one({"_id": "logger_cache"})
-        self.logger_cache = bool(doc["status"]) if doc else False  # default OFF
-        return self.logger_cache
-
-    async def set_logger_cache(self, status: bool) -> None:
-        self.logger_cache = status
-        await self.cache.update_one(
-            {"_id": "logger_cache"},
-            {"$set": {"status": status}},
-            upsert=True,
-        )
-
-    # SONG CACHE METHODS (instant replay via logger group)
-    def _song_cache_id(self, video_id: str, video: bool = False) -> str:
-        """Build a unique cache key for a video/audio track."""
-        return f"{video_id}_{'v' if video else 'a'}"
-
-    async def get_song_cache(self, video_id: str, video: bool = False) -> dict | None:
-        """Get cached Telegram file_id/message_id for a previously played track."""
-        doc = await self.songcachedb.find_one({"_id": self._song_cache_id(video_id, video)})
-        return doc
-
-    async def set_song_cache(
-        self,
-        video_id: str,
-        file_id: str,
-        message_id: int,
-        video: bool = False,
-    ) -> None:
-        """Save Telegram file_id/message_id of a track uploaded to the logger group."""
-        await self.songcachedb.update_one(
-            {"_id": self._song_cache_id(video_id, video)},
-            {
-                "$set": {
-                    "video_id": video_id,
-                    "file_id": file_id,
-                    "message_id": message_id,
-                    "video": video,
-                    "time": time(),
-                }
-            },
-            upsert=True,
-        )
-
-    async def delete_song_cache(self, video_id: str, video: bool = False) -> None:
-        """Remove a stale/invalid cache entry (e.g. expired file_id)."""
-        await self.songcachedb.delete_one({"_id": self._song_cache_id(video_id, video)})
 
     # CHANNEL PLAY METHODS
     async def get_cmode(self, chat_id: int) -> int | None:
@@ -704,7 +647,6 @@ class MongoDB:
         await self.get_users()
         await self.get_blacklisted(chat=True)  # Load blacklisted chats
         await self.get_logger()
-        await self.get_logger_cache()
         await self.get_vplay_enabled()
         
         # Preload sudoers list

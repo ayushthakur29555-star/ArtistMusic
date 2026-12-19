@@ -6,8 +6,8 @@
 # Powered By   : Artist
 # Type         : API Based Telegram Music Bot
 #
-# Bot          : @ArtistApibot
-# Channel      : https://t.me/artistbots
+# Bot          : @snehapibot
+# Channel      : https://t.me/Snehbots
 # GitHub       : https://github.com/elevenyts/ArtistMusic
 #
 # Unauthorized copying, modification, or redistribution
@@ -249,11 +249,20 @@ class TgCall(PyTgCalls):
                 return
             raise
 
+        # Local direct-play (Telegram -> 127.0.0.1 proxy): audio plays in real time but the file is
+        # fetched far faster than that, so a big probe only makes ffmpeg wait for the whole file
+        # before the first sound. Use a small probe there; keep the big one for remote URLs.
+        _is_local = str(media.file_path).startswith("http://127.0.0.1")
+        if _is_local:
+            _probe, _analyze = ("5M", "3M") if getattr(media, "video", False) else ("2M", "2M")
+        else:
+            _probe, _analyze = "10M", "5M"
+
         # Configure audio stream with optimized buffering for lag-free playback
         # PERFORMANCE FIX: Increased buffers prevent stuttering/lagging during playback
         if seek_time > 1:
             # Seeking: Still need buffers but skip to position first
-            ffmpeg_params = f"-ss {seek_time} -probesize 10M -analyzeduration 5M -rtbufsize 5M -fflags +genpts+igndts"
+            ffmpeg_params = f"-ss {seek_time} -probesize {_probe} -analyzeduration {_analyze} -rtbufsize 5M -fflags +genpts+igndts"
         else:
             # Normal playback with aggressive buffering:
             # - probesize 10M: Large input buffer (prevents underruns)
@@ -261,7 +270,7 @@ class TgCall(PyTgCalls):
             # - rtbufsize 5M: Real-time buffer (crucial for network streams)
             # - fflags +genpts+igndts: Generate PTS, ignore DTS (smooth playback)
             # - sync ext: External sync (reduces A/V desync)
-            ffmpeg_params = "-probesize 10M -analyzeduration 5M -rtbufsize 5M -fflags +genpts+igndts -sync ext"
+            ffmpeg_params = f"-probesize {_probe} -analyzeduration {_analyze} -rtbufsize 5M -fflags +genpts+igndts -sync ext"
 
         # URL source: auto-reconnect if the connection drops mid-song
         _src = str(media.file_path)

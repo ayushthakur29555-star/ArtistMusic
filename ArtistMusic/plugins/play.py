@@ -6,8 +6,8 @@
 # Powered By   : Artist
 # Type         : API Based Telegram Music Bot
 #
-# Bot          : @ArtistApibot
-# Channel      : https://t.me/artistbots
+# Bot          : @snehapibot
+# Channel      : https://t.me/Snehbots
 # GitHub       : https://github.com/elevenyts/ArtistMusic
 #
 # Unauthorized copying, modification, or redistribution
@@ -359,7 +359,7 @@ async def play_hndlr(
         return
 
     if await db.is_logger():
-        await utils.play_log(m, file.title, file.duration)
+        file.log_msg = await utils.play_log(m, file.title, file.duration)
 
     file.user = mention
     file.user_id = requester_id
@@ -469,7 +469,7 @@ async def play_hndlr(
     if not tracks:
         return
     added = playlist_to_queue(chat_id, tracks)
-    # Playlist tracks queued -> download + upload to logger group right away
+    # Playlist tracks queued -> download right away
     try:
         from ArtistMusic import preload
         asyncio.create_task(preload.start_preload(chat_id))
